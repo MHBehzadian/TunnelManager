@@ -90,7 +90,7 @@ fi
 KEY="$(cd "$DEST" && "$DEST/venv/bin/python" -m tunnelmanager --data "$DATA" apikey 2>/dev/null || true)"
 if [ -n "$KEY" ]; then
   echo
-  echo "To run it from the Nexra top-up bot (⚙️ → 🛰 تانل‌ها → اتصال TunnelManager):"
+  echo "To run it from the Nexra top-up bot (⚙️ تنظیمات → 🛰 بخش تانل‌ها: روشن، بعد 🛰 تانل‌ها → 🔌 اتصال TunnelManager):"
   echo "  address: http://$IP:$PORT"
   echo "  API key: $KEY"
 fi
